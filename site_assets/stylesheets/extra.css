@@ -24,6 +24,7 @@
   --ac-bevel-lo: #282020;
   --ac-hairline: #3c3535;
   --ac-divider: #2b2525;
+  --ac-row-sep: #4c4444;
 
   --ac-ink: #f4f2f2;
   --ac-ink-body: #d8d1d1;
@@ -79,6 +80,7 @@
   --ac-bevel-lo: #6c6464;
   --ac-hairline: #c7c0be;
   --ac-divider: #d6d0ce;
+  --ac-row-sep: #b8b0ae;
 
   --ac-ink: #1a1717;
   --ac-ink-body: #272222;
@@ -342,21 +344,37 @@
 }
 
 /* Beveled AC1 data tables */
-.md-typeset table:not([class]) {
+.md-typeset__scrollwrap {
+  overflow-x: auto;
+}
+
+.md-typeset__table {
+  display: block;
+  width: 100%;
+}
+
+.md-typeset table:not([class]),
+.md-typeset table[data-sortable-init="1"] {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
   background-color: var(--ac-surface);
   border-top: 1px solid var(--ac-bevel-hi);
   border-left: 1px solid var(--ac-bevel-mid);
   border-right: 1px solid var(--ac-bevel-lo);
   border-bottom: 1px solid var(--ac-bevel-lo);
+  border-radius: 0;
   box-shadow: none;
   font-size: 0.78rem;
 }
 
-.md-typeset table:not([class]) thead tr {
+.md-typeset table:not([class]) thead tr,
+.md-typeset table[data-sortable-init="1"] thead tr {
   background-color: var(--ac-th-bg);
 }
 
-.md-typeset table:not([class]) th {
+.md-typeset table:not([class]) th,
+.md-typeset table[data-sortable-init="1"] th {
   font-family: var(--ac-font-mono);
   font-size: 0.71rem;
   font-weight: 600;
@@ -364,28 +382,41 @@
   letter-spacing: 0.04em;
   color: var(--ac-ink);
   background-color: var(--ac-th-bg);
-  border-bottom: 1px solid var(--ac-bevel-mid);
-  padding: 0.48em 0.58em;
+  border-bottom: 1px solid var(--ac-bevel-hi);
+  padding: 0.65em 0.75em;
   white-space: nowrap;
 }
 
-.md-typeset table:not([class]) td {
-  padding: 0.42em 0.58em;
-  border-top: 1px solid var(--ac-divider);
+.md-typeset table:not([class]) td,
+.md-typeset table[data-sortable-init="1"] td {
+  padding: 0.62em 0.72em;
+  line-height: 1.5;
+  vertical-align: top;
+  border-top: 1px solid var(--ac-row-sep);
   color: var(--ac-ink-body);
 }
 
-.md-typeset table:not([class]) tbody tr:nth-child(even) {
+.md-typeset table:not([class]):has(thead th:nth-child(2):last-child) td,
+.md-typeset table[data-sortable-init="1"]:has(thead th:nth-child(2):last-child) td {
+  padding: 0.92em 0.95em;
+}
+
+.md-typeset table:not([class]) tbody tr:nth-child(even),
+.md-typeset table[data-sortable-init="1"] tbody tr:nth-child(even) {
   background-color: var(--ac-surface-alt);
 }
 
-.md-typeset table:not([class]) tbody tr:hover {
+.md-typeset table:not([class]) tbody tr:hover,
+.md-typeset table[data-sortable-init="1"] tbody tr:hover {
   background-color: var(--ac-row-hover);
 }
 
 .md-typeset table:not([class]) td[align="right"],
 .md-typeset table:not([class]) td[style*="text-align:right"],
-.md-typeset table:not([class]) td[style*="text-align: right"] {
+.md-typeset table:not([class]) td[style*="text-align: right"],
+.md-typeset table[data-sortable-init="1"] td[align="right"],
+.md-typeset table[data-sortable-init="1"] td[style*="text-align:right"],
+.md-typeset table[data-sortable-init="1"] td[style*="text-align: right"] {
   font-family: var(--ac-font-mono);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
