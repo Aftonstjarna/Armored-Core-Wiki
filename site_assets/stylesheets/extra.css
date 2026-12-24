@@ -1,0 +1,26 @@
+.md-typeset table.sortable-table th {
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.md-typeset table.sortable-table th:hover {
+  background-color: var(--md-code-bg-color);
+}
+
+.md-typeset table.sortable-table th[aria-sort="ascending"]::after {
+  content: " ▲";
+  font-size: 0.7em;
+  opacity: 0.75;
+}
+
+.md-typeset table.sortable-table th[aria-sort="descending"]::after {
+  content: " ▼";
+  font-size: 0.7em;
+  opacity: 0.75;
+}
+
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td {
+  padding: 0.45em 0.6em;
+}
