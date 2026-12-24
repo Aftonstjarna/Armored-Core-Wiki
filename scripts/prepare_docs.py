@@ -183,7 +183,7 @@ def main() -> None:
         shutil.rmtree(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    for subdir in ("javascripts", "stylesheets"):
+    for subdir in ("javascripts", "stylesheets", "images"):
         src = args.assets_dir / subdir
         if src.is_dir():
             shutil.copytree(src, out_dir / subdir)
