@@ -83,7 +83,6 @@
       headers.forEach(function (th) {
         th.setAttribute("role", "columnheader");
       });
-      table.classList.add("sortable-table");
       table.dataset.sortableInit = "1";
       new Tablesort(table);
     });

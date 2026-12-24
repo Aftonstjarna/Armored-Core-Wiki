@@ -392,28 +392,28 @@
 }
 
 /* Sortable header affordances */
-.md-typeset table.sortable-table th {
+.md-typeset table[data-sortable-init="1"] th {
   cursor: pointer;
   user-select: none;
 }
 
-.md-typeset table.sortable-table th:hover {
+.md-typeset table[data-sortable-init="1"] th:hover {
   background-color: var(--ac-th-hover);
   color: var(--ac-ink);
 }
 
-.md-typeset table.sortable-table th[aria-sort="ascending"],
-.md-typeset table.sortable-table th[aria-sort="descending"] {
+.md-typeset table[data-sortable-init="1"] th[aria-sort="ascending"],
+.md-typeset table[data-sortable-init="1"] th[aria-sort="descending"] {
   color: var(--ac-accent);
   border-bottom-color: var(--ac-accent);
 }
 
-.md-typeset table.sortable-table th[aria-sort="ascending"]::after {
+.md-typeset table[data-sortable-init="1"] th[aria-sort="ascending"]::after {
   content: " ▲";
   font-size: 0.68em;
 }
 
-.md-typeset table.sortable-table th[aria-sort="descending"]::after {
+.md-typeset table[data-sortable-init="1"] th[aria-sort="descending"]::after {
   content: " ▼";
   font-size: 0.68em;
 }
