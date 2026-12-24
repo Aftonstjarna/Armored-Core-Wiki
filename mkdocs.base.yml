@@ -11,8 +11,8 @@ theme:
   font:
     text: IBM Plex Sans
     code: IBM Plex Mono
-  favicon: images/favicon.svg
-  logo: images/favicon.svg
+  favicon: images/ravens-nest.svg
+  logo: images/ravens-nest.svg
   palette:
     - scheme: slate
       primary: black

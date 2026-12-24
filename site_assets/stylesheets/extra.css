@@ -168,8 +168,8 @@
 
 .md-header__button.md-logo img,
 .md-header__button.md-logo svg {
-  width: 1.45rem;
-  height: 1.45rem;
+  width: auto;
+  height: 1.75rem;
 }
 
 .md-search__form {
