@@ -79,6 +79,26 @@ def parse_missions_from_sidebar(wiki_dir: Path, available: set[str]) -> list[tup
     return missions
 
 
+def parse_ravens_from_sidebar(wiki_dir: Path, available: set[str]) -> list[tuple[str, str]]:
+    sidebar = wiki_dir / "_Sidebar.md"
+    ravens = []
+    if sidebar.exists():
+        text = sidebar.read_text(encoding="utf-8")
+        in_ravens = False
+        for line in text.splitlines():
+            if line.strip().startswith("### "):
+                in_ravens = line.strip() == "### AC1 Ranked Ravens"
+                continue
+            if in_ravens:
+                m = re.match(r"^-\s*\[([^\]]+)\]\((AC1-Raven-[^)#\s]+)\)", line.strip())
+                if m and m.group(2) in available:
+                    ravens.append((m.group(1), m.group(2)))
+    if not ravens:
+        for stem in sorted(s for s in available if s.startswith("AC1-Raven-")):
+            ravens.append((stem, stem))
+    return ravens
+
+
 def parse_part_categories(wiki_dir: Path, available: set[str]) -> list[tuple[str, list[tuple[str, str]]]]:
     parts_md = wiki_dir / "AC1-Parts.md"
     categories: list[tuple[str, list[tuple[str, str]]]] = []
@@ -127,6 +147,7 @@ def build_nav_yaml(wiki_dir: Path, page_map: dict[str, str]) -> str:
         ("Hidden Parts and Secrets", "AC1-Hidden-Parts-and-Secrets"),
         ("Human Plus", "AC1-Human-Plus"),
         ("Progression and Endings", "AC1-Progression-and-Endings"),
+        ("Ranked Ravens", "AC1-Ranked-Ravens"),
         ("Movement and Kaze", "AC1-Movement-and-Kaze"),
         ("PC Port Guide", "AC1-PC-Port-Guide"),
     ]
@@ -152,6 +173,13 @@ def build_nav_yaml(wiki_dir: Path, page_map: dict[str, str]) -> str:
             for lbl, stem in items:
                 lines.append(f"          - {yaml_quote(lbl)}: {page_map[stem]}")
                 used.add(stem)
+
+    ravens = parse_ravens_from_sidebar(wiki_dir, available)
+    if ravens:
+        lines.append("  - AC1 Ranked Ravens:")
+        for lbl, stem in ravens:
+            lines.append(f"      - {yaml_quote(lbl)}: {page_map[stem]}")
+            used.add(stem)
 
     if "Research" in available:
         lines.append(f"  - Research: {page_map['Research']}")
@@ -188,6 +216,10 @@ def main() -> None:
         src = args.assets_dir / subdir
         if src.is_dir():
             shutil.copytree(src, out_dir / subdir)
+
+    wiki_images = wiki_dir / "images"
+    if wiki_images.is_dir():
+        shutil.copytree(wiki_images, out_dir / "images", dirs_exist_ok=True)
 
     md_files = sorted(f for f in wiki_dir.glob("*.md") if f.name not in SKIP_FILES)
     page_map = {f.stem: ("index.md" if f.stem == "Home" else f.name) for f in md_files}
