@@ -7,20 +7,22 @@ Hub repository for the **Armored Core** player reference wiki — missions, part
 
 ## Browse the Wiki
 
-- **[Armored Core Wiki (GitHub Pages)](https://aftonstjarna.github.io/Armored-Core-Wiki/)** — public site built with Material for MkDocs, featuring clickable sortable tables and full-text search across all 196 pages.
+- **[Armored Core Wiki (GitHub Pages)](https://www.unofficial-armored-core.wiki/)** — public site built with Material for MkDocs, featuring clickable sortable tables and full-text search across all 213 pages.
 - **[Armored Core Wiki (GitHub Wiki)](https://github.com/Aftonstjarna/Armored-Core-Wiki/wiki)** — editable Markdown source wiki.
 
 Key sections:
 
-- **[Home](https://aftonstjarna.github.io/Armored-Core-Wiki/)** — overview and game index
-- **[Armored Core (1997)](https://aftonstjarna.github.io/Armored-Core-Wiki/Armored-Core-1997/)** — series hub and quick facts
-- **[Missions](https://aftonstjarna.github.io/Armored-Core-Wiki/AC1-Missions/)** — Raven Test and all 47 playable campaign missions sorted by play order
-- **[Parts](https://aftonstjarna.github.io/Armored-Core-Wiki/AC1-Parts/)** — all 138 obtainable parts across 11 categories with per-part subpages, stats, verbatim lore, acquisition, and Kaze viability
-- **[Hidden Parts and Secrets](https://aftonstjarna.github.io/Armored-Core-Wiki/AC1-Hidden-Parts-and-Secrets/)** — all 11 hidden pickups, 3 clear rewards, 7 shop unlocks, and secret button combos
-- **[Human Plus](https://aftonstjarna.github.io/Armored-Core-Wiki/AC1-Human-Plus/)** — debt reset trigger, enhancement levels, rename override, and *Struggler* toggle
-- **[Progression and Endings](https://aftonstjarna.github.io/Armored-Core-Wiki/AC1-Progression-and-Endings/)** — 15 ranked Ravens, Murakumo vs. Chrome route split, completion math, Free Play, cutscenes, and Versus mode
-- **[Movement and Kaze](https://aftonstjarna.github.io/Armored-Core-Wiki/AC1-Movement-and-Kaze/)** — frame root-motion startup physics, 8-way launch speeds, and the Kaze (風) stagger-break glitch
-- **[PC Port Guide](https://aftonstjarna.github.io/Armored-Core-Wiki/AC1-PC-Port-Guide/)** — setup, controls, settings, memory card import, custom music/cutscenes, LAN VS, cheats, and 27 offline achievements
+- **[Home](https://www.unofficial-armored-core.wiki/)** — overview and game index
+- **[Armored Core (1997)](https://www.unofficial-armored-core.wiki/Armored-Core-1997/)** — series hub and quick facts
+- **[Missions](https://www.unofficial-armored-core.wiki/AC1-Missions/)** — Raven Test and all 47 playable campaign missions sorted by play order
+- **[Mission Route Tree](https://www.unofficial-armored-core.wiki/AC1-Mission-Route-Tree/)** — campaign flowchart, window progression, alignment split, and branch lockouts
+- **[Parts](https://www.unofficial-armored-core.wiki/AC1-Parts/)** — all 138 obtainable parts across 11 categories with per-part subpages, stats, verbatim lore, acquisition, and Kaze viability
+- **[Hidden Parts and Secrets](https://www.unofficial-armored-core.wiki/AC1-Hidden-Parts-and-Secrets/)** — all 11 hidden pickups, 3 clear rewards, 7 shop unlocks, and secret button combos
+- **[Human Plus](https://www.unofficial-armored-core.wiki/AC1-Human-Plus/)** — debt reset trigger, enhancement levels, rename override, and *Struggler* toggle
+- **[Progression and Endings](https://www.unofficial-armored-core.wiki/AC1-Progression-and-Endings/)** — 15 ranked Ravens, Murakumo vs. Chrome route split, completion math, Free Play, cutscenes, and Versus mode
+- **[Ranked Ravens](https://www.unofficial-armored-core.wiki/AC1-Ranked-Ravens/)** — all 15 ranked Ravens with retail emblems, verbatim Nest bios, per-Raven subpages, and all 10 player rank bios
+- **[Movement and Kaze](https://www.unofficial-armored-core.wiki/AC1-Movement-and-Kaze/)** — frame root-motion startup physics, 8-way launch speeds, and the Kaze (風) stagger-break glitch
+- **[PC Port Guide](https://www.unofficial-armored-core.wiki/AC1-PC-Port-Guide/)** — setup, controls, settings, memory card import, custom music/cutscenes, LAN VS, cheats, and 29 offline achievements
 
 ## How GitHub Pages Mirroring Works
 
