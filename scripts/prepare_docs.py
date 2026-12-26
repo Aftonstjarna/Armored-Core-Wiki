@@ -122,6 +122,7 @@ def build_nav_yaml(wiki_dir: Path, page_map: dict[str, str]) -> str:
     ac1_guides = [
         ("Overview", "Armored-Core-1997"),
         ("Missions", "AC1-Missions"),
+        ("Mission Route Tree", "AC1-Mission-Route-Tree"),
         ("Parts", "AC1-Parts"),
         ("Hidden Parts and Secrets", "AC1-Hidden-Parts-and-Secrets"),
         ("Human Plus", "AC1-Human-Plus"),
