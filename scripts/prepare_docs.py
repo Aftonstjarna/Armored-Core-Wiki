@@ -10,6 +10,7 @@ SKIP_FILES = {"_Sidebar.md", "_Footer.md", "_Header.md"}
 ALERT_TYPES = {"NOTE", "TIP", "IMPORTANT", "WARNING", "CAUTION"}
 LINK_RE = re.compile(r"\[([^\]]*)\]\(([^)\s]+)\)")
 PART_LINK_RE = re.compile(r"\|\s*\[([^\]]+)\]\((AC1-Part-[^)#\s]+)\)")
+ACPP_PART_LINK_RE = re.compile(r"\|\s*\[([^\]]+)\]\((ACPP-Part-[^)#\s]+)\)")
 
 
 def yaml_quote(text: str) -> str:
@@ -99,8 +100,13 @@ def parse_ravens_from_sidebar(wiki_dir: Path, available: set[str]) -> list[tuple
     return ravens
 
 
-def parse_part_categories(wiki_dir: Path, available: set[str]) -> list[tuple[str, list[tuple[str, str]]]]:
-    parts_md = wiki_dir / "AC1-Parts.md"
+def parse_part_categories(
+    wiki_dir: Path,
+    available: set[str],
+    filename: str = "AC1-Parts.md",
+    link_re: re.Pattern = PART_LINK_RE,
+) -> list[tuple[str, list[tuple[str, str]]]]:
+    parts_md = wiki_dir / filename
     categories: list[tuple[str, list[tuple[str, str]]]] = []
     if not parts_md.exists():
         return categories
@@ -122,12 +128,39 @@ def parse_part_categories(wiki_dir: Path, available: set[str]) -> list[tuple[str
             current_items = []
             continue
         if current_name and line.startswith("|"):
-            pm = PART_LINK_RE.search(line)
+            pm = link_re.search(line)
             if pm and pm.group(2) in available:
-                current_items.append((pm.group(1), pm.group(2)))
+                lbl = pm.group(1).strip().strip("`")
+                current_items.append((lbl, pm.group(2)))
     if current_name and current_items:
         categories.append((current_name, current_items))
     return categories
+
+
+def parse_section_links(
+    wiki_dir: Path,
+    available: set[str],
+    section_heading: str,
+    prefix: str,
+) -> list[tuple[str, str]]:
+    sidebar = wiki_dir / "_Sidebar.md"
+    items: list[tuple[str, str]] = []
+    if sidebar.exists():
+        text = sidebar.read_text(encoding="utf-8")
+        in_sec = False
+        pat = re.compile(rf"^-\s*\[([^\]]+)\]\(({re.escape(prefix)}[^)#\s]+)\)")
+        for line in text.splitlines():
+            if line.strip().startswith("### "):
+                in_sec = line.strip() == f"### {section_heading}"
+                continue
+            if in_sec:
+                m = pat.match(line.strip())
+                if m and m.group(2) in available:
+                    items.append((m.group(1), m.group(2)))
+    if not items:
+        for stem in sorted(s for s in available if s.startswith(prefix)):
+            items.append((stem, stem))
+    return items
 
 
 def build_nav_yaml(wiki_dir: Path, page_map: dict[str, str]) -> str:
@@ -178,6 +211,48 @@ def build_nav_yaml(wiki_dir: Path, page_map: dict[str, str]) -> str:
     if ravens:
         lines.append("  - AC1 Ranked Ravens:")
         for lbl, stem in ravens:
+            lines.append(f"      - {yaml_quote(lbl)}: {page_map[stem]}")
+            used.add(stem)
+
+    acpp_guides = [
+        ("Overview", "Armored-Core-Project-Phantasma"),
+        ("Missions", "ACPP-Missions"),
+        ("Mission Route Tree", "ACPP-Mission-Route-Tree"),
+        ("Parts", "ACPP-Parts"),
+        ("Arena", "ACPP-Arena"),
+        ("Hidden Parts and Secrets", "ACPP-Hidden-Parts-and-Secrets"),
+        ("Progression and Endings", "ACPP-Progression-and-Endings"),
+        ("PC Port Guide", "ACPP-PC-Port-Guide"),
+    ]
+    present_acpp = [(lbl, stem) for lbl, stem in acpp_guides if stem in available]
+    if present_acpp:
+        lines.append('  - "Armored Core: Project Phantasma (1998)":')
+        for lbl, stem in present_acpp:
+            lines.append(f"      - {yaml_quote(lbl)}: {page_map[stem]}")
+            used.add(stem)
+
+    acpp_missions = parse_section_links(wiki_dir, available, "ACPP Missions", "ACPP-Mission-")
+    if acpp_missions:
+        lines.append("  - ACPP Missions:")
+        for lbl, stem in acpp_missions:
+            if stem in used:
+                continue
+            lines.append(f"      - {yaml_quote(lbl)}: {page_map[stem]}")
+            used.add(stem)
+
+    acpp_part_cats = parse_part_categories(wiki_dir, available, "ACPP-Parts.md", ACPP_PART_LINK_RE)
+    if acpp_part_cats:
+        lines.append("  - ACPP Parts:")
+        for cat_name, items in acpp_part_cats:
+            lines.append(f"      - {yaml_quote(cat_name)}:")
+            for lbl, stem in items:
+                lines.append(f"          - {yaml_quote(lbl)}: {page_map[stem]}")
+                used.add(stem)
+
+    acpp_arena = parse_section_links(wiki_dir, available, "ACPP Arena", "ACPP-Arena-")
+    if acpp_arena:
+        lines.append("  - ACPP Arena:")
+        for lbl, stem in acpp_arena:
             lines.append(f"      - {yaml_quote(lbl)}: {page_map[stem]}")
             used.add(stem)
 

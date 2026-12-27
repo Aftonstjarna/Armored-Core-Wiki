@@ -7,7 +7,7 @@ Hub repository for the **Armored Core** player reference wiki — missions, part
 
 ## Browse the Wiki
 
-- **[Armored Core Wiki (GitHub Pages)](https://www.unofficial-armored-core.wiki/)** — public site built with Material for MkDocs, featuring clickable sortable tables and full-text search across all 213 pages.
+- **[Armored Core Wiki (GitHub Pages)](https://www.unofficial-armored-core.wiki/)** — public site built with Material for MkDocs, featuring clickable sortable tables and full-text search across all 447 pages.
 - **[Armored Core Wiki (GitHub Wiki)](https://github.com/Aftonstjarna/Armored-Core-Wiki/wiki)** — editable Markdown source wiki.
 
 Key sections:
@@ -23,6 +23,16 @@ Key sections:
 - **[Ranked Ravens](https://www.unofficial-armored-core.wiki/AC1-Ranked-Ravens/)** — all 15 ranked Ravens with retail emblems, verbatim Nest bios, per-Raven subpages, and all 10 player rank bios
 - **[Movement and Kaze](https://www.unofficial-armored-core.wiki/AC1-Movement-and-Kaze/)** — frame root-motion startup physics, 8-way launch speeds, and the Kaze (風) stagger-break glitch
 - **[PC Port Guide](https://www.unofficial-armored-core.wiki/AC1-PC-Port-Guide/)** — setup, controls (gamepad + KB & Mouse aim), settings, memory card import, custom music/cutscenes, LAN VS, cheats, and 30 offline achievements
+
+Armored Core: Project Phantasma (1998):
+
+- **[Project Phantasma (1998)](https://www.unofficial-armored-core.wiki/Armored-Core-Project-Phantasma/)** — hub, differences from AC1, and archive manifest
+- **[ACPP Missions](https://www.unofficial-armored-core.wiki/ACPP-Missions/)** and **[Mission Route Tree](https://www.unofficial-armored-core.wiki/ACPP-Mission-Route-Tree/)** — all 17 campaign missions across 14 windows
+- **[ACPP Parts](https://www.unofficial-armored-core.wiki/ACPP-Parts/)** — all 160 obtainable parts (`138` returning, `22` new, `21` AC1-import-only)
+- **[ACPP Arena](https://www.unofficial-armored-core.wiki/ACPP-Arena/)** — all 49 AI opponents with extracted 64×64 emblems, builds, 9 reward parts, 13 stages, and 50 player rank bios
+- **[ACPP Hidden Parts and Secrets](https://www.unofficial-armored-core.wiki/ACPP-Hidden-Parts-and-Secrets/)** — 0 field pickups, Arena rewards, 13 new shop parts, import-only H+/Overweight, button combos, and camo patterns
+- **[ACPP Progression and Endings](https://www.unofficial-armored-core.wiki/ACPP-Progression-and-Endings/)** — completion math, Mission 6 branching, ending trigger, AC1 save import, and 14 mail messages
+- **[ACPP PC Port Guide](https://www.unofficial-armored-core.wiki/ACPP-PC-Port-Guide/)** — Phase 1 status of the standalone `acpp` target (`armored-core-pp-pc`)
 
 ## How GitHub Pages Mirroring Works
 
