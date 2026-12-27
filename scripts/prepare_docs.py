@@ -183,6 +183,7 @@ def build_nav_yaml(wiki_dir: Path, page_map: dict[str, str]) -> str:
         ("Ranked Ravens", "AC1-Ranked-Ravens"),
         ("Movement and Kaze", "AC1-Movement-and-Kaze"),
         ("PC Port Guide", "AC1-PC-Port-Guide"),
+        ("Modding Guide", "AC1-Modding-Guide"),
     ]
     present_guides = [(lbl, stem) for lbl, stem in ac1_guides if stem in available]
     if present_guides:
