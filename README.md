@@ -22,7 +22,7 @@ Key sections:
 - **[Progression and Endings](https://www.unofficial-armored-core.wiki/AC1-Progression-and-Endings/)** — 15 ranked Ravens, Murakumo vs. Chrome route split, completion math, Free Play, cutscenes, and Versus mode
 - **[Ranked Ravens](https://www.unofficial-armored-core.wiki/AC1-Ranked-Ravens/)** — all 15 ranked Ravens with retail emblems, verbatim Nest bios, per-Raven subpages, and all 10 player rank bios
 - **[Movement and Kaze](https://www.unofficial-armored-core.wiki/AC1-Movement-and-Kaze/)** — frame root-motion startup physics, 8-way launch speeds, and the Kaze (風) stagger-break glitch
-- **[PC Port Guide](https://www.unofficial-armored-core.wiki/AC1-PC-Port-Guide/)** — setup, controls, settings, memory card import, custom music/cutscenes, LAN VS, cheats, and 29 offline achievements
+- **[PC Port Guide](https://www.unofficial-armored-core.wiki/AC1-PC-Port-Guide/)** — setup, controls (gamepad + KB & Mouse aim), settings, memory card import, custom music/cutscenes, LAN VS, cheats, and 30 offline achievements
 
 ## How GitHub Pages Mirroring Works
 
