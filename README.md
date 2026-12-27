@@ -19,7 +19,7 @@ Key sections:
 - **[Parts](https://www.unofficial-armored-core.wiki/AC1-Parts/)** — all 138 obtainable parts across 11 categories with per-part subpages, stats, verbatim lore, acquisition, and Kaze viability
 - **[Hidden Parts and Secrets](https://www.unofficial-armored-core.wiki/AC1-Hidden-Parts-and-Secrets/)** — all 11 hidden pickups, 3 clear rewards, 7 shop unlocks, and secret button combos
 - **[Human Plus](https://www.unofficial-armored-core.wiki/AC1-Human-Plus/)** — debt reset trigger, enhancement levels, rename override, and *Struggler* toggle
-- **[Progression and Endings](https://www.unofficial-armored-core.wiki/AC1-Progression-and-Endings/)** — 15 ranked Ravens, Murakumo vs. Chrome route split, completion math, Free Play, cutscenes, and Versus mode
+- **[Progression and Endings](https://www.unofficial-armored-core.wiki/AC1-Progression-and-Endings/)** — 15 ranked Ravens, Murakumo vs. Chrome route split, completion math, Free Play, cutscenes, Versus mode, and 23 mail messages
 - **[Ranked Ravens](https://www.unofficial-armored-core.wiki/AC1-Ranked-Ravens/)** — all 15 ranked Ravens with retail emblems, verbatim Nest bios, per-Raven subpages, and all 10 player rank bios
 - **[Movement and Kaze](https://www.unofficial-armored-core.wiki/AC1-Movement-and-Kaze/)** — frame root-motion startup physics, 8-way launch speeds, and the Kaze (風) stagger-break glitch
 - **[PC Port Guide](https://www.unofficial-armored-core.wiki/AC1-PC-Port-Guide/)** — setup, controls (gamepad + KB & Mouse aim), settings, memory card import, custom music/cutscenes, LAN VS, cheats, and 30 offline achievements
