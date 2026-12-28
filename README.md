@@ -7,7 +7,7 @@ Hub repository for the **Armored Core** player reference wiki — missions, part
 
 ## Browse the Wiki
 
-- **[Armored Core Wiki (GitHub Pages)](https://www.unofficial-armored-core.wiki/)** — public site built with Material for MkDocs, featuring clickable sortable tables and full-text search across all 448 pages.
+- **[Armored Core Wiki (GitHub Pages)](https://www.unofficial-armored-core.wiki/)** — public site built with Material for MkDocs, featuring clickable sortable tables and full-text search across all 458 pages.
 - **[Armored Core Wiki (GitHub Wiki)](https://github.com/Aftonstjarna/Armored-Core-Wiki/wiki)** — editable Markdown source wiki.
 
 Key sections:
@@ -21,6 +21,7 @@ Key sections:
 - **[Human Plus](https://www.unofficial-armored-core.wiki/AC1-Human-Plus/)** — debt reset trigger, enhancement levels, rename override, and *Struggler* toggle
 - **[Progression and Endings](https://www.unofficial-armored-core.wiki/AC1-Progression-and-Endings/)** — 15 ranked Ravens, Murakumo vs. Chrome route split, completion math, Free Play, cutscenes, Versus mode, and 23 mail messages
 - **[Ranked Ravens](https://www.unofficial-armored-core.wiki/AC1-Ranked-Ravens/)** — all 15 ranked Ravens with retail emblems, verbatim Nest bios, per-Raven subpages, and all 10 player rank bios
+- **[Unranked Ravens](https://www.unofficial-armored-core.wiki/AC1-Unranked-Ravens/)** — all 6 non-ranked campaign enemy AC units with per-unit pages, verbatim dialogue, AP, combat profiles, and mission links
 - **[Movement and Kaze](https://www.unofficial-armored-core.wiki/AC1-Movement-and-Kaze/)** — frame root-motion startup physics, 8-way launch speeds, and the Kaze (風) stagger-break glitch
 - **[PC Port Guide](https://www.unofficial-armored-core.wiki/AC1-PC-Port-Guide/)** — `v0.6.1` setup, MSAA, controls (gamepad + KB & Mouse aim + native typing), settings, memory card import, custom music/cutscenes, experimental mod loader, LAN VS, cheats, and 29 offline achievements
 - **[Modding Guide](https://www.unofficial-armored-core.wiki/AC1-Modding-Guide/)** — experimental mod loader reference for modders: `mod.json`, load order, layered overrides, custom parts and blade waves, Nest mail rewards, custom JSON missions, save sidecars, and [ac-psx-modding](https://github.com/Aftonstjarna/ac-psx-modding) authoring tools
@@ -31,6 +32,7 @@ Armored Core: Project Phantasma (1998):
 - **[ACPP Missions](https://www.unofficial-armored-core.wiki/ACPP-Missions/)** and **[Mission Route Tree](https://www.unofficial-armored-core.wiki/ACPP-Mission-Route-Tree/)** — all 17 campaign missions across 14 windows
 - **[ACPP Parts](https://www.unofficial-armored-core.wiki/ACPP-Parts/)** — all 160 obtainable parts (`138` returning, `22` new, `21` AC1-import-only)
 - **[ACPP Arena](https://www.unofficial-armored-core.wiki/ACPP-Arena/)** — all 49 AI opponents with extracted 64×64 emblems, builds, 9 reward parts, 13 stages, and 50 player rank bios
+- **[ACPP Story Ravens](https://www.unofficial-armored-core.wiki/ACPP-Story-Ravens/)** — non-Arena story Ravens Sumika and Stinger with verbatim dialogue, mission appearances, and AP values
 - **[ACPP Hidden Parts and Secrets](https://www.unofficial-armored-core.wiki/ACPP-Hidden-Parts-and-Secrets/)** — 0 field pickups, Arena rewards, 13 new shop parts, import-only H+/Overweight, button combos, and camo patterns
 - **[ACPP Progression and Endings](https://www.unofficial-armored-core.wiki/ACPP-Progression-and-Endings/)** — completion math, Mission 6 branching, ending trigger, AC1 save import, and 14 mail messages
 - **[ACPP PC Port Guide](https://www.unofficial-armored-core.wiki/ACPP-PC-Port-Guide/)** — Phase 1 status of the standalone `acpp` target (`armored-core-pp-pc`)

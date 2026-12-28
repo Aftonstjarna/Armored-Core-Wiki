@@ -181,6 +181,7 @@ def build_nav_yaml(wiki_dir: Path, page_map: dict[str, str]) -> str:
         ("Human Plus", "AC1-Human-Plus"),
         ("Progression and Endings", "AC1-Progression-and-Endings"),
         ("Ranked Ravens", "AC1-Ranked-Ravens"),
+        ("Unranked Ravens", "AC1-Unranked-Ravens"),
         ("Movement and Kaze", "AC1-Movement-and-Kaze"),
         ("PC Port Guide", "AC1-PC-Port-Guide"),
         ("Modding Guide", "AC1-Modding-Guide"),
@@ -215,12 +216,20 @@ def build_nav_yaml(wiki_dir: Path, page_map: dict[str, str]) -> str:
             lines.append(f"      - {yaml_quote(lbl)}: {page_map[stem]}")
             used.add(stem)
 
+    unranked_ravens = parse_section_links(wiki_dir, available, "AC1 Unranked Ravens", "AC1-Unranked-Raven-")
+    if unranked_ravens:
+        lines.append("  - AC1 Unranked Ravens:")
+        for lbl, stem in unranked_ravens:
+            lines.append(f"      - {yaml_quote(lbl)}: {page_map[stem]}")
+            used.add(stem)
+
     acpp_guides = [
         ("Overview", "Armored-Core-Project-Phantasma"),
         ("Missions", "ACPP-Missions"),
         ("Mission Route Tree", "ACPP-Mission-Route-Tree"),
         ("Parts", "ACPP-Parts"),
         ("Arena", "ACPP-Arena"),
+        ("Story Ravens", "ACPP-Story-Ravens"),
         ("Hidden Parts and Secrets", "ACPP-Hidden-Parts-and-Secrets"),
         ("Progression and Endings", "ACPP-Progression-and-Endings"),
         ("PC Port Guide", "ACPP-PC-Port-Guide"),
@@ -254,6 +263,13 @@ def build_nav_yaml(wiki_dir: Path, page_map: dict[str, str]) -> str:
     if acpp_arena:
         lines.append("  - ACPP Arena:")
         for lbl, stem in acpp_arena:
+            lines.append(f"      - {yaml_quote(lbl)}: {page_map[stem]}")
+            used.add(stem)
+
+    acpp_story_ravens = parse_section_links(wiki_dir, available, "ACPP Story Ravens", "ACPP-Story-Raven-")
+    if acpp_story_ravens:
+        lines.append("  - ACPP Story Ravens:")
+        for lbl, stem in acpp_story_ravens:
             lines.append(f"      - {yaml_quote(lbl)}: {page_map[stem]}")
             used.add(stem)
 
