@@ -7,7 +7,7 @@ Hub repository for the **Armored Core** player reference wiki — missions, part
 
 ## Browse the Wiki
 
-- **[Armored Core Wiki (GitHub Pages)](https://www.unofficial-armored-core.wiki/)** — public site built with Material for MkDocs, featuring clickable sortable tables and full-text search across all 458 pages.
+- **[Armored Core Wiki (GitHub Pages)](https://www.unofficial-armored-core.wiki/)** — public site built with Material for MkDocs, featuring clickable sortable tables and full-text search across all 463 pages.
 - **[Armored Core Wiki (GitHub Wiki)](https://github.com/Aftonstjarna/Armored-Core-Wiki/wiki)** — editable Markdown source wiki.
 
 Key sections:
@@ -20,8 +20,9 @@ Key sections:
 - **[Hidden Parts and Secrets](https://www.unofficial-armored-core.wiki/AC1-Hidden-Parts-and-Secrets/)** — all 11 hidden pickups, 3 clear rewards, 7 shop unlocks, and secret button combos
 - **[Human Plus](https://www.unofficial-armored-core.wiki/AC1-Human-Plus/)** — debt reset trigger, enhancement levels, rename override, and *Struggler* toggle
 - **[Progression and Endings](https://www.unofficial-armored-core.wiki/AC1-Progression-and-Endings/)** — 15 ranked Ravens, Murakumo vs. Chrome route split, completion math, Free Play, cutscenes, Versus mode, and 23 mail messages
-- **[Ranked Ravens](https://www.unofficial-armored-core.wiki/AC1-Ranked-Ravens/)** — all 15 ranked Ravens with retail emblems, verbatim Nest bios, per-Raven subpages, and all 10 player rank bios
-- **[Unranked Ravens](https://www.unofficial-armored-core.wiki/AC1-Unranked-Ravens/)** — all 6 non-ranked campaign enemy AC units with per-unit pages, verbatim dialogue, AP, combat profiles, and mission links
+- **[Ranked Ravens](https://www.unofficial-armored-core.wiki/AC1-Ranked-Ravens/)** — all 15 ranked Ravens with retail emblems, verbatim Nest bios, Official Data Book profiles and AC builds, per-Raven subpages, and all 10 player rank bios
+- **[Unranked Ravens](https://www.unofficial-armored-core.wiki/AC1-Unranked-Ravens/)** — all 10 non-ranked and unmanned (CHAOS) campaign enemy AC units with Official Data Book profiles, verbatim dialogue, AP, combat profiles, and mission links
+- **[World and Glossary](https://www.unofficial-armored-core.wiki/AC1-World-and-Glossary/)** — official *Armored Core Official Data Book* setting terminology (`用語解説`) with verbatim Japanese alongside English translations
 - **[Movement and Kaze](https://www.unofficial-armored-core.wiki/AC1-Movement-and-Kaze/)** — frame root-motion startup physics, 8-way launch speeds, and the Kaze (風) stagger-break glitch
 - **[PC Port Guide](https://www.unofficial-armored-core.wiki/AC1-PC-Port-Guide/)** — `v0.6.1` setup, MSAA, controls (gamepad + KB & Mouse aim + native typing), settings, memory card import, custom music/cutscenes, experimental mod loader, LAN VS, cheats, and 29 offline achievements
 - **[Modding Guide](https://www.unofficial-armored-core.wiki/AC1-Modding-Guide/)** — experimental mod loader reference for modders: `mod.json`, load order, layered overrides, custom parts and blade waves, Nest mail rewards, custom JSON missions, save sidecars, and [ac-psx-modding](https://github.com/Aftonstjarna/ac-psx-modding) authoring tools
