@@ -22,8 +22,8 @@ Key sections:
 - **[Progression and Endings](https://www.unofficial-armored-core.wiki/AC1-Progression-and-Endings/)** — 15 ranked Ravens, Murakumo vs. Chrome route split, completion math, Free Play, cutscenes, Versus mode, and 23 mail messages
 - **[Ranked Ravens](https://www.unofficial-armored-core.wiki/AC1-Ranked-Ravens/)** — all 15 ranked Ravens with retail emblems, verbatim Nest bios, per-Raven subpages, and all 10 player rank bios
 - **[Movement and Kaze](https://www.unofficial-armored-core.wiki/AC1-Movement-and-Kaze/)** — frame root-motion startup physics, 8-way launch speeds, and the Kaze (風) stagger-break glitch
-- **[PC Port Guide](https://www.unofficial-armored-core.wiki/AC1-PC-Port-Guide/)** — `v0.6.0` setup, MSAA, controls (gamepad + KB & Mouse aim + native typing), settings, memory card import, custom music/cutscenes, mod loader, LAN VS, cheats, and 30 offline achievements
-- **[Modding Guide](https://www.unofficial-armored-core.wiki/AC1-Modding-Guide/)** — mod loader reference for modders: `mod.json`, load order, layered overrides, custom parts and blade waves, Nest mail rewards, custom JSON missions, save sidecars, and authoring tools
+- **[PC Port Guide](https://www.unofficial-armored-core.wiki/AC1-PC-Port-Guide/)** — `v0.6.1` setup, MSAA, controls (gamepad + KB & Mouse aim + native typing), settings, memory card import, custom music/cutscenes, experimental mod loader, LAN VS, cheats, and 29 offline achievements
+- **[Modding Guide](https://www.unofficial-armored-core.wiki/AC1-Modding-Guide/)** — experimental mod loader reference for modders: `mod.json`, load order, layered overrides, custom parts and blade waves, Nest mail rewards, custom JSON missions, save sidecars, and [ac-psx-modding](https://github.com/Aftonstjarna/ac-psx-modding) authoring tools
 
 Armored Core: Project Phantasma (1998):
 
