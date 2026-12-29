@@ -184,6 +184,7 @@ def build_nav_yaml(wiki_dir: Path, page_map: dict[str, str]) -> str:
         ("Unranked Ravens", "AC1-Unranked-Ravens"),
         ("World and Glossary", "AC1-World-and-Glossary"),
         ("Movement and Kaze", "AC1-Movement-and-Kaze"),
+        ("Combat and Mechanics", "AC1-Combat-and-Mechanics"),
         ("PC Port Guide", "AC1-PC-Port-Guide"),
         ("Modding Guide", "AC1-Modding-Guide"),
     ]
