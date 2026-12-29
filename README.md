@@ -24,7 +24,7 @@ Key sections:
 - **[Unranked Ravens](https://www.unofficial-armored-core.wiki/AC1-Unranked-Ravens/)** — all 10 non-ranked and unmanned (CHAOS) campaign enemy AC units with Official Data Book profiles, verbatim dialogue, AP, combat profiles, and mission links
 - **[World and Glossary](https://www.unofficial-armored-core.wiki/AC1-World-and-Glossary/)** — official *Armored Core Official Data Book* setting terminology (`用語解説`) with verbatim Japanese alongside English translations
 - **[Movement and Kaze](https://www.unofficial-armored-core.wiki/AC1-Movement-and-Kaze/)** — frame root-motion startup physics, 8-way launch speeds, and the Kaze (風) stagger-break glitch
-- **[PC Port Guide](https://www.unofficial-armored-core.wiki/AC1-PC-Port-Guide/)** — `v0.6.1` setup, MSAA, controls (gamepad + KB & Mouse aim + native typing), settings, memory card import, custom music/cutscenes, experimental mod loader, LAN VS, cheats, and 29 offline achievements
+- **[PC Port Guide](https://www.unofficial-armored-core.wiki/AC1-PC-Port-Guide/)** — `v0.7.0` setup, experimental ARM64/macOS/Android ports, `.slangp` shaders, MSAA, JP/PT-BR locale packs, controls (gamepad + KB & Mouse aim + native typing), settings, memory card import, custom music/cutscenes, experimental mod loader, LAN VS, cheats, and 44 offline achievements
 - **[Modding Guide](https://www.unofficial-armored-core.wiki/AC1-Modding-Guide/)** — experimental mod loader reference for modders: `mod.json`, load order, layered overrides, custom parts and blade waves, Nest mail rewards, custom JSON missions, save sidecars, and [ac-psx-modding](https://github.com/Aftonstjarna/ac-psx-modding) authoring tools
 
 Armored Core: Project Phantasma (1998):
